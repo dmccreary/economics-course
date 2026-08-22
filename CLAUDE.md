@@ -75,7 +75,7 @@ This project uses Claude AI skills:
 
 A complete list of intelligent textbook generation Claude Code skills is described on the website:
 
-`https://github.com/dmccreary/claude-skills/tree/main/skills`
+`https://github.com/dmccreary/ibook-skills/tree/main/skills`
 
 ## Supporting Shell Scripts
 
