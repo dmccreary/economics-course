@@ -41,5 +41,12 @@
     "commonMisconceptions": [],
     "assessmentOpportunities": []
   },
+<<<<<<< HEAD
   "chapter": "06-market-failures"
+=======
+  "chapter": "06-market-failures",
+  "search": {
+    "showcase": true
+  }
+>>>>>>> b92be66926adc1a18a441455f8d7f18c9481da0e
 }
