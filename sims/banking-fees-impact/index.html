@@ -5333,7 +5333,7 @@
 <p><a class="md-button md-button--primary" href="main.html">View Fullscreen</a></p>
 <h2 id="sample-iframe">Sample iframe<a class="headerlink" href="#sample-iframe" title="Permanent link">&para;</a></h2>
 <p>Copy this iframe to embed this chart on your website:</p>
-<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">iframe</span> <span class="na">src</span><span class="o">=</span><span class="s">&quot;https://dmccreary.github.io/personal-finance/sims/banking-fees-impact/main.html&quot;</span> <span class="na">width</span><span class="o">=</span><span class="s">&quot;100%&quot;</span> <span class="na">height</span><span class="o">=</span><span class="s">&quot;570&quot;</span> <span class="na">scrolling</span><span class="o">=</span><span class="s">&quot;no&quot;</span><span class="p">&gt;&lt;/</span><span class="nt">iframe</span><span class="p">&gt;</span>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">iframe</span> <span class="na">src</span><span class="o">=</span><span class="s">"https://dmccreary.github.io/personal-finance/sims/banking-fees-impact/main.html"</span> <span class="na">width</span><span class="o">=</span><span class="s">"100%"</span> <span class="na">height</span><span class="o">=</span><span class="s">"570"</span> <span class="na">scrolling</span><span class="o">=</span><span class="s">"no"</span><span class="p">&gt;&lt;/</span><span class="nt">iframe</span><span class="p">&gt;</span>
 </code></pre></div>
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
 <p>This visualization demonstrates how simple awareness and smart banking habits can save students hundreds of dollars each year. By comparing three different user types, students can see the dramatic impact of their banking choices:</p>
@@ -5547,12 +5547,12 @@
 <h3 id="changing-the-data">Changing the Data<a class="headerlink" href="#changing-the-data" title="Permanent link">&para;</a></h3>
 <p>To modify the fee amounts, edit the <code>data</code> object in <code>main.html</code>:</p>
 <div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="nx">labels</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s1">&#39;Fee-Aware Banker&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Average User&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Fee-Heavy User&#39;</span><span class="p">],</span>
+<span class="w">    </span><span class="nx">labels</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s1">'Fee-Aware Banker'</span><span class="p">,</span><span class="w"> </span><span class="s1">'Average User'</span><span class="p">,</span><span class="w"> </span><span class="s1">'Fee-Heavy User'</span><span class="p">],</span>
 <span class="w">    </span><span class="nx">datasets</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">        </span><span class="p">{</span>
-<span class="w">            </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Monthly Maintenance Fees&#39;</span><span class="p">,</span>
+<span class="w">            </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">'Monthly Maintenance Fees'</span><span class="p">,</span>
 <span class="w">            </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">120</span><span class="p">,</span><span class="w"> </span><span class="mf">144</span><span class="p">],</span><span class="w">  </span><span class="c1">// Annual amounts for each user type</span>
-<span class="w">            </span><span class="nx">backgroundColor</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;rgba(54, 162, 235, 0.8)&#39;</span><span class="p">,</span>
+<span class="w">            </span><span class="nx">backgroundColor</span><span class="o">:</span><span class="w"> </span><span class="s1">'rgba(54, 162, 235, 0.8)'</span><span class="p">,</span>
 <span class="w">        </span><span class="p">},</span>
 <span class="w">        </span><span class="c1">// ... more datasets</span>
 <span class="w">    </span><span class="p">]</span>
@@ -5561,20 +5561,20 @@
 <h3 id="adjusting-colors">Adjusting Colors<a class="headerlink" href="#adjusting-colors" title="Permanent link">&para;</a></h3>
 <p>Customize the color scheme by modifying the <code>backgroundColor</code> and <code>borderColor</code> properties in each dataset:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
-<span class="w">    </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Overdraft Fees&#39;</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">'Overdraft Fees'</span><span class="p">,</span>
 <span class="w">    </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">70</span><span class="p">,</span><span class="w"> </span><span class="mf">280</span><span class="p">],</span>
-<span class="w">    </span><span class="nx">backgroundColor</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;rgba(255, 99, 132, 0.8)&#39;</span><span class="p">,</span><span class="w">  </span><span class="c1">// Change this</span>
-<span class="w">    </span><span class="nx">borderColor</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;rgb(255, 99, 132)&#39;</span><span class="p">,</span><span class="w">             </span><span class="c1">// And this</span>
+<span class="w">    </span><span class="nx">backgroundColor</span><span class="o">:</span><span class="w"> </span><span class="s1">'rgba(255, 99, 132, 0.8)'</span><span class="p">,</span><span class="w">  </span><span class="c1">// Change this</span>
+<span class="w">    </span><span class="nx">borderColor</span><span class="o">:</span><span class="w"> </span><span class="s1">'rgb(255, 99, 132)'</span><span class="p">,</span><span class="w">             </span><span class="c1">// And this</span>
 <span class="w">    </span><span class="nx">borderWidth</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span>
 <span class="p">}</span>
 </code></pre></div>
 <h3 id="modifying-tooltips">Modifying Tooltips<a class="headerlink" href="#modifying-tooltips" title="Permanent link">&para;</a></h3>
 <p>Update the avoidance tips shown in tooltips by editing the <code>feeAvoidanceTips</code> object:</p>
 <div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">feeAvoidanceTips</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="s1">&#39;Monthly Maintenance Fees&#39;</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">        </span><span class="s1">&#39;Fee-Aware Banker&#39;</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Your custom tip here&#39;</span><span class="p">,</span>
-<span class="w">        </span><span class="s1">&#39;Average User&#39;</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Your custom tip here&#39;</span><span class="p">,</span>
-<span class="w">        </span><span class="s1">&#39;Fee-Heavy User&#39;</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Your custom tip here&#39;</span>
+<span class="w">    </span><span class="s1">'Monthly Maintenance Fees'</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="s1">'Fee-Aware Banker'</span><span class="o">:</span><span class="w"> </span><span class="s1">'Your custom tip here'</span><span class="p">,</span>
+<span class="w">        </span><span class="s1">'Average User'</span><span class="o">:</span><span class="w"> </span><span class="s1">'Your custom tip here'</span><span class="p">,</span>
+<span class="w">        </span><span class="s1">'Fee-Heavy User'</span><span class="o">:</span><span class="w"> </span><span class="s1">'Your custom tip here'</span>
 <span class="w">    </span><span class="p">},</span>
 <span class="w">    </span><span class="c1">// ... more fee categories</span>
 <span class="p">};</span>
@@ -5590,7 +5590,7 @@
 <span class="w">            </span><span class="nx">stacked</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
 <span class="w">            </span><span class="nx">max</span><span class="o">:</span><span class="w"> </span><span class="mf">800</span><span class="p">,</span><span class="w">  </span><span class="c1">// Maximum Y-axis value</span>
 <span class="w">            </span><span class="nx">title</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
-<span class="w">                </span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Total Annual Fees ($)&#39;</span>
+<span class="w">                </span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="s1">'Total Annual Fees ($)'</span>
 <span class="w">            </span><span class="p">}</span>
 <span class="w">        </span><span class="p">}</span>
 <span class="w">    </span><span class="p">}</span>
@@ -5603,10 +5603,10 @@
 <li>Add corresponding data values to each dataset's <code>data</code> array</li>
 <li>Add tooltip tips for the new user type in <code>feeAvoidanceTips</code></li>
 </ol>
-<div class="highlight"><pre><span></span><code><span class="nx">labels</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s1">&#39;Fee-Aware Banker&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Average User&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Fee-Heavy User&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Super Saver&#39;</span><span class="p">],</span>
+<div class="highlight"><pre><span></span><code><span class="nx">labels</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="s1">'Fee-Aware Banker'</span><span class="p">,</span><span class="w"> </span><span class="s1">'Average User'</span><span class="p">,</span><span class="w"> </span><span class="s1">'Fee-Heavy User'</span><span class="p">,</span><span class="w"> </span><span class="s1">'Super Saver'</span><span class="p">],</span>
 <span class="nx">datasets</span><span class="o">:</span><span class="w"> </span><span class="p">[</span>
 <span class="w">    </span><span class="p">{</span>
-<span class="w">        </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">&#39;Monthly Maintenance Fees&#39;</span><span class="p">,</span>
+<span class="w">        </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s1">'Monthly Maintenance Fees'</span><span class="p">,</span>
 <span class="w">        </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">120</span><span class="p">,</span><span class="w"> </span><span class="mf">144</span><span class="p">,</span><span class="w"> </span><span class="mf">0</span><span class="p">],</span><span class="w">  </span><span class="c1">// Added value for Super Saver</span>
 <span class="w">        </span><span class="c1">// ...</span>
 <span class="w">    </span><span class="p">}</span>
