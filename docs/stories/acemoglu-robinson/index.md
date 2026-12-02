@@ -1,9 +1,9 @@
 ---
 title: The Border at Nogales
 description: A graphic-novel story of how Daron Acemoglu and James Robinson stood at a border fence and asked the most important question in economics — why are some nations rich and others poor?
-image: /stories/acemoglu-robinson/cover.png
-og:image: /stories/acemoglu-robinson/cover.png
-twitter:image: /stories/acemoglu-robinson/cover.png
+image: stories/acemoglu-robinson/cover.jpg
+og:image: stories/acemoglu-robinson/cover.jpg
+twitter:image: stories/acemoglu-robinson/cover.jpg
 social:
    cards: false
 ---

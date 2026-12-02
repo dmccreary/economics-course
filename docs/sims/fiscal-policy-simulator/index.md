@@ -1,9 +1,9 @@
 ---
 title: Fiscal Policy Impact Simulator
 description: Interactive p5.js MicroSim for fiscal policy impact simulator.
-image: /sims/fiscal-policy-simulator/fiscal-policy-simulator.png
-og:image: /sims/fiscal-policy-simulator/fiscal-policy-simulator.png
-twitter:image: /sims/fiscal-policy-simulator/fiscal-policy-simulator.png
+image: sims/fiscal-policy-simulator/fiscal-policy-simulator.png
+og:image: sims/fiscal-policy-simulator/fiscal-policy-simulator.png
+twitter:image: sims/fiscal-policy-simulator/fiscal-policy-simulator.png
 social:
    cards: false
 quality_score: 76

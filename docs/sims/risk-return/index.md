@@ -1,9 +1,9 @@
 ---
 title: Investment Risk-Return Explorer
 description: Interactive p5.js MicroSim for investment risk-return explorer.
-image: /sims/risk-return/risk-return.png
-og:image: /sims/risk-return/risk-return.png
-twitter:image: /sims/risk-return/risk-return.png
+image: sims/risk-return/risk-return.png
+og:image: sims/risk-return/risk-return.png
+twitter:image: sims/risk-return/risk-return.png
 social:
    cards: false
 quality_score: 76

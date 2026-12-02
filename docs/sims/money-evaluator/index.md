@@ -1,9 +1,9 @@
 ---
 title: Money Characteristics Evaluator
 description: Interactive p5.js MicroSim for money characteristics evaluator.
-image: /sims/money-evaluator/money-evaluator.png
-og:image: /sims/money-evaluator/money-evaluator.png
-twitter:image: /sims/money-evaluator/money-evaluator.png
+image: sims/money-evaluator/money-evaluator.png
+og:image: sims/money-evaluator/money-evaluator.png
+twitter:image: sims/money-evaluator/money-evaluator.png
 social:
    cards: false
 quality_score: 76

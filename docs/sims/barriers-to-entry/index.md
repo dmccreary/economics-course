@@ -1,9 +1,9 @@
 ---
 title: Barriers to Entry Builder
 description: Interactive p5.js MicroSim for barriers to entry builder.
-image: /sims/barriers-to-entry/barriers-to-entry.png
-og:image: /sims/barriers-to-entry/barriers-to-entry.png
-twitter:image: /sims/barriers-to-entry/barriers-to-entry.png
+image: sims/barriers-to-entry/barriers-to-entry.png
+og:image: sims/barriers-to-entry/barriers-to-entry.png
+twitter:image: sims/barriers-to-entry/barriers-to-entry.png
 social:
    cards: false
 quality_score: 76

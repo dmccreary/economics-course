@@ -1,9 +1,9 @@
 ---
 title: Profit Maximization Finder
 description: Interactive p5.js MicroSim for profit maximization finder.
-image: /sims/profit-maximization-finder/profit-maximization-finder.png
-og:image: /sims/profit-maximization-finder/profit-maximization-finder.png
-twitter:image: /sims/profit-maximization-finder/profit-maximization-finder.png
+image: sims/profit-maximization-finder/profit-maximization-finder.png
+og:image: sims/profit-maximization-finder/profit-maximization-finder.png
+twitter:image: sims/profit-maximization-finder/profit-maximization-finder.png
 social:
    cards: false
 quality_score: 76

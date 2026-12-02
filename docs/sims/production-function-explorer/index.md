@@ -1,9 +1,9 @@
 ---
 title: Production Function Explorer
 description: Interactive p5.js MicroSim for production function explorer.
-image: /sims/production-function-explorer/production-function-explorer.png
-og:image: /sims/production-function-explorer/production-function-explorer.png
-twitter:image: /sims/production-function-explorer/production-function-explorer.png
+image: sims/production-function-explorer/production-function-explorer.png
+og:image: sims/production-function-explorer/production-function-explorer.png
+twitter:image: sims/production-function-explorer/production-function-explorer.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Platform Economics Simulator
 description: Interactive p5.js MicroSim for platform economics simulator.
-image: /sims/platform-economics/platform-economics.png
-og:image: /sims/platform-economics/platform-economics.png
-twitter:image: /sims/platform-economics/platform-economics.png
+image: sims/platform-economics/platform-economics.png
+og:image: sims/platform-economics/platform-economics.png
+twitter:image: sims/platform-economics/platform-economics.png
 social:
    cards: false
 quality_score: 76

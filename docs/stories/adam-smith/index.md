@@ -1,9 +1,9 @@
 ---
 title: The Wealth of Watching - Adam Smith's Revolution
 description: A graphic-novel story of how a shy, absent-minded Scottish professor watched pin makers at work and discovered the hidden engine of prosperity — launching the science of economics.
-image: /stories/adam-smith/cover.png
-og:image: /stories/adam-smith/cover.png
-twitter:image: /stories/adam-smith/cover.png
+image: stories/adam-smith/cover.png
+og:image: stories/adam-smith/cover.png
+twitter:image: stories/adam-smith/cover.png
 social:
    cards: false
 ---

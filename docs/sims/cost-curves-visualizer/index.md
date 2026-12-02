@@ -1,9 +1,9 @@
 ---
 title: Cost Curves Visualizer
 description: Interactive p5.js MicroSim for cost curves visualizer.
-image: /sims/cost-curves-visualizer/cost-curves-visualizer.png
-og:image: /sims/cost-curves-visualizer/cost-curves-visualizer.png
-twitter:image: /sims/cost-curves-visualizer/cost-curves-visualizer.png
+image: sims/cost-curves-visualizer/cost-curves-visualizer.png
+og:image: sims/cost-curves-visualizer/cost-curves-visualizer.png
+twitter:image: sims/cost-curves-visualizer/cost-curves-visualizer.png
 social:
    cards: false
 quality_score: 76

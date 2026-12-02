@@ -1,9 +1,9 @@
 ---
 title: Supply Shifters Interactive Map
 description: Interactive p5.js MicroSim for supply shifters interactive map.
-image: /sims/supply-shifters/supply-shifters.png
-og:image: /sims/supply-shifters/supply-shifters.png
-twitter:image: /sims/supply-shifters/supply-shifters.png
+image: sims/supply-shifters/supply-shifters.png
+og:image: sims/supply-shifters/supply-shifters.png
+twitter:image: sims/supply-shifters/supply-shifters.png
 social:
    cards: false
 quality_score: 76

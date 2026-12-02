@@ -1,9 +1,9 @@
 ---
 title: The Calmest Person in the Room - Janet Yellen
 description: A graphic-novel story of how a Brooklyn-born economist who cared deeply about unemployment rose to lead the Federal Reserve through crisis and shatter glass ceilings in American finance.
-image: /stories/janet-yellen/cover.png
-og:image: /stories/janet-yellen/cover.png
-twitter:image: /stories/janet-yellen/cover.png
+image: stories/janet-yellen/cover.jpg
+og:image: stories/janet-yellen/cover.jpg
+twitter:image: stories/janet-yellen/cover.jpg
 social:
    cards: false
 ---

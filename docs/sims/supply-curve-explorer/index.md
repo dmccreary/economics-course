@@ -1,9 +1,9 @@
 ---
 title: Supply Curve Explorer
 description: Interactive p5.js MicroSim for supply curve explorer.
-image: /sims/supply-curve-explorer/supply-curve-explorer.png
-og:image: /sims/supply-curve-explorer/supply-curve-explorer.png
-twitter:image: /sims/supply-curve-explorer/supply-curve-explorer.png
+image: sims/supply-curve-explorer/supply-curve-explorer.png
+og:image: sims/supply-curve-explorer/supply-curve-explorer.png
+twitter:image: sims/supply-curve-explorer/supply-curve-explorer.png
 social:
    cards: false
 quality_score: 76

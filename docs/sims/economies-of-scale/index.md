@@ -1,9 +1,9 @@
 ---
 title: Economies of Scale Visualizer
 description: Interactive p5.js MicroSim for economies of scale visualizer.
-image: /sims/economies-of-scale/economies-of-scale.png
-og:image: /sims/economies-of-scale/economies-of-scale.png
-twitter:image: /sims/economies-of-scale/economies-of-scale.png
+image: sims/economies-of-scale/economies-of-scale.png
+og:image: sims/economies-of-scale/economies-of-scale.png
+twitter:image: sims/economies-of-scale/economies-of-scale.png
 social:
    cards: false
 quality_score: 76

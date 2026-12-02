@@ -1,9 +1,9 @@
 ---
 title: Trade Balance Visualizer
 description: Interactive p5.js MicroSim for trade balance visualizer.
-image: /sims/trade-balance/trade-balance.png
-og:image: /sims/trade-balance/trade-balance.png
-twitter:image: /sims/trade-balance/trade-balance.png
+image: sims/trade-balance/trade-balance.png
+og:image: sims/trade-balance/trade-balance.png
+twitter:image: sims/trade-balance/trade-balance.png
 social:
    cards: false
 quality_score: 76

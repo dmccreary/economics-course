@@ -1,9 +1,9 @@
 ---
 title: Nominal vs Real GDP Comparison
 description: Interactive p5.js MicroSim for nominal vs real gdp comparison.
-image: /sims/nominal-real-gdp/nominal-real-gdp.png
-og:image: /sims/nominal-real-gdp/nominal-real-gdp.png
-twitter:image: /sims/nominal-real-gdp/nominal-real-gdp.png
+image: sims/nominal-real-gdp/nominal-real-gdp.png
+og:image: sims/nominal-real-gdp/nominal-real-gdp.png
+twitter:image: sims/nominal-real-gdp/nominal-real-gdp.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Tax Incidence Explorer
 description: Interactive p5.js MicroSim for tax incidence explorer.
-image: /sims/tax-incidence-explorer/tax-incidence-explorer.png
-og:image: /sims/tax-incidence-explorer/tax-incidence-explorer.png
-twitter:image: /sims/tax-incidence-explorer/tax-incidence-explorer.png
+image: sims/tax-incidence-explorer/tax-incidence-explorer.png
+og:image: sims/tax-incidence-explorer/tax-incidence-explorer.png
+twitter:image: sims/tax-incidence-explorer/tax-incidence-explorer.png
 social:
    cards: false
 quality_score: 76

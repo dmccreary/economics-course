@@ -1,9 +1,9 @@
 ---
 title: Correlation vs Causation Detector
 description: Interactive p5.js MicroSim for correlation vs causation detector.
-image: /sims/correlation-causation/correlation-causation.png
-og:image: /sims/correlation-causation/correlation-causation.png
-twitter:image: /sims/correlation-causation/correlation-causation.png
+image: sims/correlation-causation/correlation-causation.png
+og:image: sims/correlation-causation/correlation-causation.png
+twitter:image: sims/correlation-causation/correlation-causation.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Budget Builder Tool
 description: Interactive p5.js MicroSim for budget builder tool.
-image: /sims/budget-builder/budget-builder.png
-og:image: /sims/budget-builder/budget-builder.png
-twitter:image: /sims/budget-builder/budget-builder.png
+image: sims/budget-builder/budget-builder.png
+og:image: sims/budget-builder/budget-builder.png
+twitter:image: sims/budget-builder/budget-builder.png
 social:
    cards: false
 quality_score: 76

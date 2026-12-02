@@ -1,9 +1,9 @@
 ---
 title: Human Capital ROI Calculator
 description: Interactive p5.js MicroSim for human capital roi calculator.
-image: /sims/human-capital-roi/human-capital-roi.png
-og:image: /sims/human-capital-roi/human-capital-roi.png
-twitter:image: /sims/human-capital-roi/human-capital-roi.png
+image: sims/human-capital-roi/human-capital-roi.png
+og:image: sims/human-capital-roi/human-capital-roi.png
+twitter:image: sims/human-capital-roi/human-capital-roi.png
 social:
    cards: false
 quality_score: 76

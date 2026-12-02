@@ -1,9 +1,9 @@
 ---
 title: Demand Shifters Cause-Effect Map
 description: Interactive p5.js MicroSim for demand shifters cause-effect map.
-image: /sims/demand-shifters/demand-shifters.png
-og:image: /sims/demand-shifters/demand-shifters.png
-twitter:image: /sims/demand-shifters/demand-shifters.png
+image: sims/demand-shifters/demand-shifters.png
+og:image: sims/demand-shifters/demand-shifters.png
+twitter:image: sims/demand-shifters/demand-shifters.png
 social:
    cards: false
 quality_score: 76

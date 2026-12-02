@@ -1,9 +1,9 @@
 ---
 title: Business Cycle Explorer
 description: Interactive p5.js MicroSim for business cycle explorer.
-image: /sims/business-cycle-explorer/business-cycle-explorer.png
-og:image: /sims/business-cycle-explorer/business-cycle-explorer.png
-twitter:image: /sims/business-cycle-explorer/business-cycle-explorer.png
+image: sims/business-cycle-explorer/business-cycle-explorer.png
+og:image: sims/business-cycle-explorer/business-cycle-explorer.png
+twitter:image: sims/business-cycle-explorer/business-cycle-explorer.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Demand Curve Explorer
 description: Interactive p5.js MicroSim for demand curve explorer.
-image: /sims/demand-curve-explorer/demand-curve-explorer.png
-og:image: /sims/demand-curve-explorer/demand-curve-explorer.png
-twitter:image: /sims/demand-curve-explorer/demand-curve-explorer.png
+image: sims/demand-curve-explorer/demand-curve-explorer.png
+og:image: sims/demand-curve-explorer/demand-curve-explorer.png
+twitter:image: sims/demand-curve-explorer/demand-curve-explorer.png
 social:
    cards: false
 quality_score: 75

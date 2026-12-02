@@ -1,9 +1,9 @@
 ---
 title: Basic Economics - Thomas Sowell's Clear Thinking
 description: A graphic-novel story of how a boy from Harlem who dropped out of high school became one of America's most influential economists, teaching millions to see past intentions to consequences.
-image: /stories/thomas-sowell/cover.png
-og:image: /stories/thomas-sowell/cover.png
-twitter:image: /stories/thomas-sowell/cover.png
+image: stories/thomas-sowell/cover.jpg
+og:image: stories/thomas-sowell/cover.jpg
+twitter:image: stories/thomas-sowell/cover.jpg
 social:
    cards: false
 ---

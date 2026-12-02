@@ -1,9 +1,9 @@
 ---
 title: Trade Argument Evaluator
 description: Interactive p5.js MicroSim for trade argument evaluator.
-image: /sims/trade-evaluator/trade-evaluator.png
-og:image: /sims/trade-evaluator/trade-evaluator.png
-twitter:image: /sims/trade-evaluator/trade-evaluator.png
+image: sims/trade-evaluator/trade-evaluator.png
+og:image: sims/trade-evaluator/trade-evaluator.png
+twitter:image: sims/trade-evaluator/trade-evaluator.png
 social:
    cards: false
 quality_score: 76

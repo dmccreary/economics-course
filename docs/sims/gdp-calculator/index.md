@@ -1,9 +1,9 @@
 ---
 title: GDP Calculator
 description: Interactive p5.js MicroSim for gdp calculator.
-image: /sims/gdp-calculator/gdp-calculator.png
-og:image: /sims/gdp-calculator/gdp-calculator.png
-twitter:image: /sims/gdp-calculator/gdp-calculator.png
+image: sims/gdp-calculator/gdp-calculator.png
+og:image: sims/gdp-calculator/gdp-calculator.png
+twitter:image: sims/gdp-calculator/gdp-calculator.png
 social:
    cards: false
 quality_score: 76

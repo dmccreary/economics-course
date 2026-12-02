@@ -1,9 +1,9 @@
 ---
 title: Governing the Commons - Elinor Ostrom's Revolution
 description: A graphic-novel story of how a woman told she could not study economics spent decades studying real communities and overturned one of the field's most famous ideas — proving the commons are not a tragedy.
-image: /stories/elinor-ostrom/cover.png
-og:image: /stories/elinor-ostrom/cover.png
-twitter:image: /stories/elinor-ostrom/cover.png
+image: stories/elinor-ostrom/cover.png
+og:image: stories/elinor-ostrom/cover.png
+twitter:image: stories/elinor-ostrom/cover.png
 social:
    cards: false
 ---

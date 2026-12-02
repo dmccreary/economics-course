@@ -1,9 +1,9 @@
 ---
 title: Budget Constraint Explorer
 description: Interactive p5.js MicroSim for budget constraint explorer.
-image: /sims/budget-constraint-explorer/budget-constraint-explorer.png
-og:image: /sims/budget-constraint-explorer/budget-constraint-explorer.png
-twitter:image: /sims/budget-constraint-explorer/budget-constraint-explorer.png
+image: sims/budget-constraint-explorer/budget-constraint-explorer.png
+og:image: sims/budget-constraint-explorer/budget-constraint-explorer.png
+twitter:image: sims/budget-constraint-explorer/budget-constraint-explorer.png
 social:
    cards: false
 quality_score: 76

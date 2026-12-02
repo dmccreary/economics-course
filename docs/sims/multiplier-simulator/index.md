@@ -1,9 +1,9 @@
 ---
 title: Multiplier Effect Simulator
 description: Interactive p5.js MicroSim for multiplier effect simulator.
-image: /sims/multiplier-simulator/multiplier-simulator.png
-og:image: /sims/multiplier-simulator/multiplier-simulator.png
-twitter:image: /sims/multiplier-simulator/multiplier-simulator.png
+image: sims/multiplier-simulator/multiplier-simulator.png
+og:image: sims/multiplier-simulator/multiplier-simulator.png
+twitter:image: sims/multiplier-simulator/multiplier-simulator.png
 social:
    cards: false
 quality_score: 76

@@ -17,8 +17,10 @@ pip install mkdocs mkdocs-material
 # Build site
 mkdocs build
 
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# This book also builds with Zensical (the Rust-based successor to MkDocs
+# from the Material team) and deploys via GitHub Actions
+# (.github/workflows/docs.yml) on every push to main, not `mkdocs gh-deploy`.
+zensical build --clean
 ```
 
 **Important:** Do NOT start or kill `mkdocs serve` processes. The user runs it in their own terminal to watch watchdog file change rebuilds.

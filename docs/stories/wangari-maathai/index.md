@@ -1,9 +1,9 @@
 ---
 title: The Green Belt - Wangari Maathai's Economics of Trees
 description: A graphic-novel story of how a Kenyan biologist defied a government, planted 51 million trees, and proved that the economy and the environment are one system — winning the Nobel Peace Prize.
-image: /stories/wangari-maathai/cover.png
-og:image: /stories/wangari-maathai/cover.png
-twitter:image: /stories/wangari-maathai/cover.png
+image: stories/wangari-maathai/cover.jpg
+og:image: stories/wangari-maathai/cover.jpg
+twitter:image: stories/wangari-maathai/cover.jpg
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Unemployment Rate Calculator
 description: Interactive p5.js MicroSim for unemployment rate calculator.
-image: /sims/unemployment-calculator/unemployment-calculator.png
-og:image: /sims/unemployment-calculator/unemployment-calculator.png
-twitter:image: /sims/unemployment-calculator/unemployment-calculator.png
+image: sims/unemployment-calculator/unemployment-calculator.png
+og:image: sims/unemployment-calculator/unemployment-calculator.png
+twitter:image: sims/unemployment-calculator/unemployment-calculator.png
 social:
    cards: false
 quality_score: 76

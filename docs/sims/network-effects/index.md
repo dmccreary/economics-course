@@ -1,9 +1,9 @@
 ---
 title: Network Effects Visualizer
 description: Interactive p5.js MicroSim for network effects visualizer.
-image: /sims/network-effects/network-effects.png
-og:image: /sims/network-effects/network-effects.png
-twitter:image: /sims/network-effects/network-effects.png
+image: sims/network-effects/network-effects.png
+og:image: sims/network-effects/network-effects.png
+twitter:image: sims/network-effects/network-effects.png
 social:
    cards: false
 quality_score: 76

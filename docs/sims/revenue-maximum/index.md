@@ -2,7 +2,7 @@
 title: Revenue Maximum
 description: An interactive MicroSim demonstrating how revenue changes with price and the concept of maximum revenue.
 quality_score: 92
-image: revenue-maximum.png
+image: sims/revenue-maximum/revenue-maximum.png
 social:
     cards: false
 ---

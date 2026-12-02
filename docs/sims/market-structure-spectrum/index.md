@@ -1,9 +1,9 @@
 ---
 title: Market Structure Spectrum
 description: Interactive p5.js MicroSim for market structure spectrum.
-image: /sims/market-structure-spectrum/market-structure-spectrum.png
-og:image: /sims/market-structure-spectrum/market-structure-spectrum.png
-twitter:image: /sims/market-structure-spectrum/market-structure-spectrum.png
+image: sims/market-structure-spectrum/market-structure-spectrum.png
+og:image: sims/market-structure-spectrum/market-structure-spectrum.png
+twitter:image: sims/market-structure-spectrum/market-structure-spectrum.png
 social:
    cards: false
 quality_score: 76

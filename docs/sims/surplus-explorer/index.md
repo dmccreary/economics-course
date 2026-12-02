@@ -1,9 +1,9 @@
 ---
 title: Surplus Explorer
 description: Interactive p5.js MicroSim for surplus explorer.
-image: /sims/surplus-explorer/surplus-explorer.png
-og:image: /sims/surplus-explorer/surplus-explorer.png
-twitter:image: /sims/surplus-explorer/surplus-explorer.png
+image: sims/surplus-explorer/surplus-explorer.png
+og:image: sims/surplus-explorer/surplus-explorer.png
+twitter:image: sims/surplus-explorer/surplus-explorer.png
 social:
    cards: false
 quality_score: 76

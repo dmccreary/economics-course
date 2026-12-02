@@ -1,9 +1,9 @@
 ---
 title: GDP Components Breakdown
 description: Interactive p5.js MicroSim for gdp components breakdown.
-image: /sims/gdp-components-pie/gdp-components-pie.png
-og:image: /sims/gdp-components-pie/gdp-components-pie.png
-twitter:image: /sims/gdp-components-pie/gdp-components-pie.png
+image: sims/gdp-components-pie/gdp-components-pie.png
+og:image: sims/gdp-components-pie/gdp-components-pie.png
+twitter:image: sims/gdp-components-pie/gdp-components-pie.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: CPI Market Basket
 description: Interactive p5.js MicroSim for cpi market basket.
-image: /sims/cpi-basket-explorer/cpi-basket-explorer.png
-og:image: /sims/cpi-basket-explorer/cpi-basket-explorer.png
-twitter:image: /sims/cpi-basket-explorer/cpi-basket-explorer.png
+image: sims/cpi-basket-explorer/cpi-basket-explorer.png
+og:image: sims/cpi-basket-explorer/cpi-basket-explorer.png
+twitter:image: sims/cpi-basket-explorer/cpi-basket-explorer.png
 social:
    cards: false
 quality_score: 75

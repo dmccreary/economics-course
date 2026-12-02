@@ -1,9 +1,9 @@
 ---
 title: Government Budget Balancer
 description: Interactive p5.js MicroSim for government budget balancer.
-image: /sims/budget-balancer/budget-balancer.png
-og:image: /sims/budget-balancer/budget-balancer.png
-twitter:image: /sims/budget-balancer/budget-balancer.png
+image: sims/budget-balancer/budget-balancer.png
+og:image: sims/budget-balancer/budget-balancer.png
+twitter:image: sims/budget-balancer/budget-balancer.png
 social:
    cards: false
 quality_score: 76

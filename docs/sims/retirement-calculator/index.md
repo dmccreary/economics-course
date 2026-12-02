@@ -1,9 +1,9 @@
 ---
 title: Retirement Savings Calculator
 description: Interactive p5.js MicroSim for retirement savings calculator.
-image: /sims/retirement-calculator/retirement-calculator.png
-og:image: /sims/retirement-calculator/retirement-calculator.png
-twitter:image: /sims/retirement-calculator/retirement-calculator.png
+image: sims/retirement-calculator/retirement-calculator.png
+og:image: sims/retirement-calculator/retirement-calculator.png
+twitter:image: sims/retirement-calculator/retirement-calculator.png
 social:
    cards: false
 quality_score: 76

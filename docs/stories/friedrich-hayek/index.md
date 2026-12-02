@@ -1,9 +1,9 @@
 ---
 title: The Map No One Can Draw - Friedrich Hayek
 description: A graphic-novel story of how an Austrian economist watched central planners fail and discovered that prices are a language — carrying knowledge no single mind could ever hold.
-image: /stories/friedrich-hayek/cover.png
-og:image: /stories/friedrich-hayek/cover.png
-twitter:image: /stories/friedrich-hayek/cover.png
+image: stories/friedrich-hayek/cover.png
+og:image: stories/friedrich-hayek/cover.png
+twitter:image: stories/friedrich-hayek/cover.png
 social:
    cards: false
 ---

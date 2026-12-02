@@ -1,9 +1,9 @@
 ---
 title: Efficiency-Equity Spectrum
 description: Interactive p5.js MicroSim for efficiency-equity spectrum.
-image: /sims/efficiency-equity-spectrum/efficiency-equity-spectrum.png
-og:image: /sims/efficiency-equity-spectrum/efficiency-equity-spectrum.png
-twitter:image: /sims/efficiency-equity-spectrum/efficiency-equity-spectrum.png
+image: sims/efficiency-equity-spectrum/efficiency-equity-spectrum.png
+og:image: sims/efficiency-equity-spectrum/efficiency-equity-spectrum.png
+twitter:image: sims/efficiency-equity-spectrum/efficiency-equity-spectrum.png
 social:
    cards: false
 quality_score: 76

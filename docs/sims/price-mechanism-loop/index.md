@@ -1,9 +1,9 @@
 ---
 title: Price Mechanism Feedback Loop
 description: Interactive p5.js MicroSim for price mechanism feedback loop.
-image: /sims/price-mechanism-loop/price-mechanism-loop.png
-og:image: /sims/price-mechanism-loop/price-mechanism-loop.png
-twitter:image: /sims/price-mechanism-loop/price-mechanism-loop.png
+image: sims/price-mechanism-loop/price-mechanism-loop.png
+og:image: sims/price-mechanism-loop/price-mechanism-loop.png
+twitter:image: sims/price-mechanism-loop/price-mechanism-loop.png
 social:
    cards: false
 quality_score: 76

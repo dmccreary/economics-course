@@ -1,9 +1,9 @@
 ---
 title: Monetary and Fiscal Policy Dashboard
 description: Interactive p5.js MicroSim for monetary and fiscal policy dashboard.
-image: /sims/policy-dashboard/policy-dashboard.png
-og:image: /sims/policy-dashboard/policy-dashboard.png
-twitter:image: /sims/policy-dashboard/policy-dashboard.png
+image: sims/policy-dashboard/policy-dashboard.png
+og:image: sims/policy-dashboard/policy-dashboard.png
+twitter:image: sims/policy-dashboard/policy-dashboard.png
 social:
    cards: false
 quality_score: 76

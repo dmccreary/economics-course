@@ -1,9 +1,9 @@
 ---
 title: Unemployment Type Classifier
 description: Interactive p5.js MicroSim for unemployment type classifier.
-image: /sims/unemployment-classifier/unemployment-classifier.png
-og:image: /sims/unemployment-classifier/unemployment-classifier.png
-twitter:image: /sims/unemployment-classifier/unemployment-classifier.png
+image: sims/unemployment-classifier/unemployment-classifier.png
+og:image: sims/unemployment-classifier/unemployment-classifier.png
+twitter:image: sims/unemployment-classifier/unemployment-classifier.png
 social:
    cards: false
 quality_score: 76

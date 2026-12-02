@@ -1,9 +1,9 @@
 ---
 title: Who's In the Labor Force?
 description: Interactive p5.js MicroSim for who's in the labor force?.
-image: /sims/labor-force-breakdown/labor-force-breakdown.png
-og:image: /sims/labor-force-breakdown/labor-force-breakdown.png
-twitter:image: /sims/labor-force-breakdown/labor-force-breakdown.png
+image: sims/labor-force-breakdown/labor-force-breakdown.png
+og:image: sims/labor-force-breakdown/labor-force-breakdown.png
+twitter:image: sims/labor-force-breakdown/labor-force-breakdown.png
 social:
    cards: false
 quality_score: 76

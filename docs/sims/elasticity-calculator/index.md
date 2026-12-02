@@ -1,9 +1,9 @@
 ---
 title: Elasticity Calculator
 description: Interactive p5.js MicroSim for elasticity calculator.
-image: /sims/elasticity-calculator/elasticity-calculator.png
-og:image: /sims/elasticity-calculator/elasticity-calculator.png
-twitter:image: /sims/elasticity-calculator/elasticity-calculator.png
+image: sims/elasticity-calculator/elasticity-calculator.png
+og:image: sims/elasticity-calculator/elasticity-calculator.png
+twitter:image: sims/elasticity-calculator/elasticity-calculator.png
 social:
    cards: false
 quality_score: 76

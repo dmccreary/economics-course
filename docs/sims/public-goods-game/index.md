@@ -1,9 +1,9 @@
 ---
 title: Public Goods Contribution Game
 description: Interactive p5.js MicroSim for public goods contribution game.
-image: /sims/public-goods-game/public-goods-game.png
-og:image: /sims/public-goods-game/public-goods-game.png
-twitter:image: /sims/public-goods-game/public-goods-game.png
+image: sims/public-goods-game/public-goods-game.png
+og:image: sims/public-goods-game/public-goods-game.png
+twitter:image: sims/public-goods-game/public-goods-game.png
 social:
    cards: false
 quality_score: 76

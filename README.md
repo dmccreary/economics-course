@@ -67,11 +67,10 @@ Open your browser to `http://localhost:8000`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This will build the site and push it to the `gh-pages` branch.
+This site builds and deploys automatically via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main`, using
+[Zensical](https://github.com/zensical/zensical) rather than
+`mkdocs gh-deploy`. No manual deploy step is needed.
 
 ### Using the Book
 

@@ -1,9 +1,9 @@
 ---
 title: Substitutes and Complements Network
 description: Interactive p5.js MicroSim for substitutes and complements network.
-image: /sims/related-goods-network/related-goods-network.png
-og:image: /sims/related-goods-network/related-goods-network.png
-twitter:image: /sims/related-goods-network/related-goods-network.png
+image: sims/related-goods-network/related-goods-network.png
+og:image: sims/related-goods-network/related-goods-network.png
+twitter:image: sims/related-goods-network/related-goods-network.png
 social:
    cards: false
 quality_score: 76

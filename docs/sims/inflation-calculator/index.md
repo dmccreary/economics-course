@@ -1,9 +1,9 @@
 ---
 title: Inflation Impact Calculator
 description: Interactive p5.js MicroSim for inflation impact calculator.
-image: /sims/inflation-calculator/inflation-calculator.png
-og:image: /sims/inflation-calculator/inflation-calculator.png
-twitter:image: /sims/inflation-calculator/inflation-calculator.png
+image: sims/inflation-calculator/inflation-calculator.png
+og:image: sims/inflation-calculator/inflation-calculator.png
+twitter:image: sims/inflation-calculator/inflation-calculator.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: Credit Score Simulator
 description: Interactive p5.js MicroSim for credit score simulator.
-image: /sims/credit-score/credit-score.png
-og:image: /sims/credit-score/credit-score.png
-twitter:image: /sims/credit-score/credit-score.png
+image: sims/credit-score/credit-score.png
+og:image: sims/credit-score/credit-score.png
+twitter:image: sims/credit-score/credit-score.png
 social:
    cards: false
 quality_score: 76

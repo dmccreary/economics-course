@@ -1,9 +1,9 @@
 ---
 title: Tariff Impact Simulator
 description: Interactive p5.js MicroSim for tariff impact simulator.
-image: /sims/tariff-simulator/tariff-simulator.png
-og:image: /sims/tariff-simulator/tariff-simulator.png
-twitter:image: /sims/tariff-simulator/tariff-simulator.png
+image: sims/tariff-simulator/tariff-simulator.png
+og:image: sims/tariff-simulator/tariff-simulator.png
+twitter:image: sims/tariff-simulator/tariff-simulator.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Globalization Impact Analyzer
 description: Interactive p5.js MicroSim for globalization impact analyzer.
-image: /sims/globalization-impact/globalization-impact.png
-og:image: /sims/globalization-impact/globalization-impact.png
-twitter:image: /sims/globalization-impact/globalization-impact.png
+image: sims/globalization-impact/globalization-impact.png
+og:image: sims/globalization-impact/globalization-impact.png
+twitter:image: sims/globalization-impact/globalization-impact.png
 social:
    cards: false
 quality_score: 76

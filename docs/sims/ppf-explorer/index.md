@@ -1,9 +1,9 @@
 ---
 title: Production Possibilities Frontier
 description: Interactive p5.js MicroSim for production possibilities frontier.
-image: /sims/ppf-explorer/ppf-explorer.png
-og:image: /sims/ppf-explorer/ppf-explorer.png
-twitter:image: /sims/ppf-explorer/ppf-explorer.png
+image: sims/ppf-explorer/ppf-explorer.png
+og:image: sims/ppf-explorer/ppf-explorer.png
+twitter:image: sims/ppf-explorer/ppf-explorer.png
 social:
    cards: false
 quality_score: 76

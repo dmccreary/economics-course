@@ -1,9 +1,9 @@
 ---
 title: The Innovation Gap - Lisa Cook Counts What Was Lost
 description: A graphic-novel story of how economist Lisa Cook used patent data to measure the devastating cost of racial violence on American innovation — and then helped shape the nation's monetary policy.
-image: /stories/lisa-cook/cover.png
-og:image: /stories/lisa-cook/cover.png
-twitter:image: /stories/lisa-cook/cover.png
+image: stories/lisa-cook/cover.png
+og:image: stories/lisa-cook/cover.png
+twitter:image: stories/lisa-cook/cover.png
 social:
    cards: false
 ---

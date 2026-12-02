@@ -1,9 +1,9 @@
 ---
 title: Market Power in Real Industries
 description: Interactive p5.js MicroSim for market power in real industries.
-image: /sims/market-power-map/market-power-map.png
-og:image: /sims/market-power-map/market-power-map.png
-twitter:image: /sims/market-power-map/market-power-map.png
+image: sims/market-power-map/market-power-map.png
+og:image: sims/market-power-map/market-power-map.png
+twitter:image: sims/market-power-map/market-power-map.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Fed Interest Rate Simulator
 description: Interactive p5.js MicroSim for fed interest rate simulator.
-image: /sims/fed-rate-simulator/fed-rate-simulator.png
-og:image: /sims/fed-rate-simulator/fed-rate-simulator.png
-twitter:image: /sims/fed-rate-simulator/fed-rate-simulator.png
+image: sims/fed-rate-simulator/fed-rate-simulator.png
+og:image: sims/fed-rate-simulator/fed-rate-simulator.png
+twitter:image: sims/fed-rate-simulator/fed-rate-simulator.png
 social:
    cards: false
 quality_score: 76

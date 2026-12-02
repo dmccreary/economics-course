@@ -1,9 +1,9 @@
 ---
 title: Price Taker vs Price Maker Simulator
 description: Interactive p5.js MicroSim for price taker vs price maker simulator.
-image: /sims/price-taker-vs-maker/price-taker-vs-maker.png
-og:image: /sims/price-taker-vs-maker/price-taker-vs-maker.png
-twitter:image: /sims/price-taker-vs-maker/price-taker-vs-maker.png
+image: sims/price-taker-vs-maker/price-taker-vs-maker.png
+og:image: sims/price-taker-vs-maker/price-taker-vs-maker.png
+twitter:image: sims/price-taker-vs-maker/price-taker-vs-maker.png
 social:
    cards: false
 quality_score: 76

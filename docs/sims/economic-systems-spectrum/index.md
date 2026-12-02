@@ -1,9 +1,9 @@
 ---
 title: Economic Systems Comparison
 description: Interactive p5.js MicroSim for economic systems comparison.
-image: /sims/economic-systems-spectrum/economic-systems-spectrum.png
-og:image: /sims/economic-systems-spectrum/economic-systems-spectrum.png
-twitter:image: /sims/economic-systems-spectrum/economic-systems-spectrum.png
+image: sims/economic-systems-spectrum/economic-systems-spectrum.png
+og:image: sims/economic-systems-spectrum/economic-systems-spectrum.png
+twitter:image: sims/economic-systems-spectrum/economic-systems-spectrum.png
 social:
    cards: false
 quality_score: 75

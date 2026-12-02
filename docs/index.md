@@ -5,6 +5,8 @@ image: img/cover.png
 og:image: img/cover.png
 hide:
     - toc
+social:
+   cards: false
 ---
 
 # Welcome to Interactive Intelligent Textbook Introduction to Economics

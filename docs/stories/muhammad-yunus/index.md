@@ -1,9 +1,9 @@
 ---
 title: Twenty-Seven Dollars - Muhammad Yunus
 description: A graphic-novel story of how a Bangladeshi economics professor lent twenty-seven dollars to forty-two villagers and sparked the microfinance revolution that proved the poorest people on Earth are creditworthy.
-image: /stories/muhammad-yunus/cover.png
-og:image: /stories/muhammad-yunus/cover.png
-twitter:image: /stories/muhammad-yunus/cover.png
+image: stories/muhammad-yunus/cover.jpg
+og:image: stories/muhammad-yunus/cover.jpg
+twitter:image: stories/muhammad-yunus/cover.jpg
 social:
    cards: false
 ---

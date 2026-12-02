@@ -1,9 +1,9 @@
 ---
 title: Diminishing Marginal Benefit
 description: Interactive p5.js MicroSim for diminishing marginal benefit.
-image: /sims/marginal-benefit-pizza/marginal-benefit-pizza.png
-og:image: /sims/marginal-benefit-pizza/marginal-benefit-pizza.png
-twitter:image: /sims/marginal-benefit-pizza/marginal-benefit-pizza.png
+image: sims/marginal-benefit-pizza/marginal-benefit-pizza.png
+og:image: sims/marginal-benefit-pizza/marginal-benefit-pizza.png
+twitter:image: sims/marginal-benefit-pizza/marginal-benefit-pizza.png
 social:
    cards: false
 quality_score: 75

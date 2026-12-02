@@ -1,9 +1,9 @@
 ---
 title: The Muqaddimah - Ibn Khaldun, The First Economist
 description: A graphic-novel story of how a 14th-century North African scholar survived plague, exile, and shipwreck to write the most advanced economic theory the world had ever seen — four centuries before Adam Smith.
-image: /stories/ibn-khaldun/cover.png
-og:image: /stories/ibn-khaldun/cover.png
-twitter:image: /stories/ibn-khaldun/cover.png
+image: stories/ibn-khaldun/cover.jpg
+og:image: stories/ibn-khaldun/cover.jpg
+twitter:image: stories/ibn-khaldun/cover.jpg
 social:
    cards: false
 ---

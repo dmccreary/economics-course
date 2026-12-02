@@ -1,9 +1,9 @@
 ---
 title: What Actually Works - Esther Duflo's Revolution
 description: A graphic-novel story of how a young French economist brought the rigor of medical experiments to the fight against poverty, proving that science — not ideology — is the key to helping the world's poorest people.
-image: /stories/esther-duflo/cover.png
-og:image: /stories/esther-duflo/cover.png
-twitter:image: /stories/esther-duflo/cover.png
+image: stories/esther-duflo/cover.png
+og:image: stories/esther-duflo/cover.png
+twitter:image: stories/esther-duflo/cover.png
 social:
    cards: false
 ---

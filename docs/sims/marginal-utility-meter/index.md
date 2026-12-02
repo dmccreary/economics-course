@@ -1,9 +1,9 @@
 ---
 title: Marginal Utility Satisfaction Meter
 description: Interactive p5.js MicroSim for marginal utility satisfaction meter.
-image: /sims/marginal-utility-meter/marginal-utility-meter.png
-og:image: /sims/marginal-utility-meter/marginal-utility-meter.png
-twitter:image: /sims/marginal-utility-meter/marginal-utility-meter.png
+image: sims/marginal-utility-meter/marginal-utility-meter.png
+og:image: sims/marginal-utility-meter/marginal-utility-meter.png
+twitter:image: sims/marginal-utility-meter/marginal-utility-meter.png
 social:
    cards: false
 quality_score: 75

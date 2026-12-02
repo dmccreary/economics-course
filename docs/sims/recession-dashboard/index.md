@@ -1,9 +1,9 @@
 ---
 title: Recession Indicators Dashboard
 description: Interactive p5.js MicroSim for recession indicators dashboard.
-image: /sims/recession-dashboard/recession-dashboard.png
-og:image: /sims/recession-dashboard/recession-dashboard.png
-twitter:image: /sims/recession-dashboard/recession-dashboard.png
+image: sims/recession-dashboard/recession-dashboard.png
+og:image: sims/recession-dashboard/recession-dashboard.png
+twitter:image: sims/recession-dashboard/recession-dashboard.png
 social:
    cards: false
 quality_score: 76

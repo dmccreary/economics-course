@@ -1,9 +1,9 @@
 ---
 title: Tragedy of the Commons Simulator
 description: Interactive p5.js MicroSim for tragedy of the commons simulator.
-image: /sims/tragedy-commons/tragedy-commons.png
-og:image: /sims/tragedy-commons/tragedy-commons.png
-twitter:image: /sims/tragedy-commons/tragedy-commons.png
+image: sims/tragedy-commons/tragedy-commons.png
+og:image: sims/tragedy-commons/tragedy-commons.png
+twitter:image: sims/tragedy-commons/tragedy-commons.png
 social:
    cards: false
 quality_score: 76

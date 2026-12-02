@@ -1,9 +1,9 @@
 ---
 title: Phillips Curve Explorer
 description: Interactive p5.js MicroSim for phillips curve explorer.
-image: /sims/phillips-curve/phillips-curve.png
-og:image: /sims/phillips-curve/phillips-curve.png
-twitter:image: /sims/phillips-curve/phillips-curve.png
+image: sims/phillips-curve/phillips-curve.png
+og:image: sims/phillips-curve/phillips-curve.png
+twitter:image: sims/phillips-curve/phillips-curve.png
 social:
    cards: false
 quality_score: 76

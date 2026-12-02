@@ -1,9 +1,9 @@
 ---
 title: The Consequences of Peace - John Maynard Keynes
 description: A graphic-novel story of how a young British Treasury advisor predicted economic catastrophe at Versailles, was mocked for his warnings, and then revolutionized economics during the Great Depression.
-image: /stories/john-maynard-keynes/cover.png
-og:image: /stories/john-maynard-keynes/cover.png
-twitter:image: /stories/john-maynard-keynes/cover.png
+image: stories/john-maynard-keynes/cover.png
+og:image: stories/john-maynard-keynes/cover.png
+twitter:image: stories/john-maynard-keynes/cover.png
 social:
    cards: false
 ---

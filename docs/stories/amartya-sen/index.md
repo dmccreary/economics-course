@@ -1,9 +1,9 @@
 ---
 title: The Boy Who Saw the Famine - Amartya Sen
 description: A graphic-novel story of how a young boy witnessed the Bengal Famine of 1943 and grew up to revolutionize economics by proving that development means freedom, not just wealth.
-image: /stories/amartya-sen/cover.png
-og:image: /stories/amartya-sen/cover.png
-twitter:image: /stories/amartya-sen/cover.png
+image: stories/amartya-sen/cover.png
+og:image: stories/amartya-sen/cover.png
+twitter:image: stories/amartya-sen/cover.png
 social:
    cards: false
 ---

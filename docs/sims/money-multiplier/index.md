@@ -1,9 +1,9 @@
 ---
 title: Fractional Reserve Money Multiplier
 description: Interactive p5.js MicroSim for fractional reserve money multiplier.
-image: /sims/money-multiplier/money-multiplier.png
-og:image: /sims/money-multiplier/money-multiplier.png
-twitter:image: /sims/money-multiplier/money-multiplier.png
+image: sims/money-multiplier/money-multiplier.png
+og:image: sims/money-multiplier/money-multiplier.png
+twitter:image: sims/money-multiplier/money-multiplier.png
 social:
    cards: false
 quality_score: 76

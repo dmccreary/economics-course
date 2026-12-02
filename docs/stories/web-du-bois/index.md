@@ -1,9 +1,9 @@
 ---
 title: Every Block, Every Door - W.E.B. Du Bois
 description: A graphic-novel story of how a young Black sociologist knocked on every door in Philadelphia's Seventh Ward and revolutionized economics with data that proved poverty was systemic, not personal.
-image: /stories/web-du-bois/cover.png
-og:image: /stories/web-du-bois/cover.png
-twitter:image: /stories/web-du-bois/cover.png
+image: stories/web-du-bois/cover.jpg
+og:image: stories/web-du-bois/cover.jpg
+twitter:image: stories/web-du-bois/cover.jpg
 social:
    cards: false
 ---

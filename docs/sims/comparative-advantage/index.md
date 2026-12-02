@@ -1,9 +1,9 @@
 ---
 title: Comparative Advantage Calculator
 description: Interactive p5.js MicroSim for comparative advantage calculator.
-image: /sims/comparative-advantage/comparative-advantage.png
-og:image: /sims/comparative-advantage/comparative-advantage.png
-twitter:image: /sims/comparative-advantage/comparative-advantage.png
+image: sims/comparative-advantage/comparative-advantage.png
+og:image: sims/comparative-advantage/comparative-advantage.png
+twitter:image: sims/comparative-advantage/comparative-advantage.png
 social:
    cards: false
 quality_score: 76

@@ -1,9 +1,9 @@
 ---
 title: Opportunity Cost Calculator
 description: Interactive p5.js MicroSim for opportunity cost calculator.
-image: /sims/opportunity-cost-calculator/opportunity-cost-calculator.png
-og:image: /sims/opportunity-cost-calculator/opportunity-cost-calculator.png
-twitter:image: /sims/opportunity-cost-calculator/opportunity-cost-calculator.png
+image: sims/opportunity-cost-calculator/opportunity-cost-calculator.png
+og:image: sims/opportunity-cost-calculator/opportunity-cost-calculator.png
+twitter:image: sims/opportunity-cost-calculator/opportunity-cost-calculator.png
 social:
    cards: false
 quality_score: 75

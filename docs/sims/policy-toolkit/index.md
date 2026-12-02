@@ -1,9 +1,9 @@
 ---
 title: Government Policy Toolkit
 description: Interactive p5.js MicroSim for government policy toolkit.
-image: /sims/policy-toolkit/policy-toolkit.png
-og:image: /sims/policy-toolkit/policy-toolkit.png
-twitter:image: /sims/policy-toolkit/policy-toolkit.png
+image: sims/policy-toolkit/policy-toolkit.png
+og:image: sims/policy-toolkit/policy-toolkit.png
+twitter:image: sims/policy-toolkit/policy-toolkit.png
 social:
    cards: false
 quality_score: 76

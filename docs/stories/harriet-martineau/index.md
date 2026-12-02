@@ -1,9 +1,9 @@
 ---
 title: The Woman Who Translated Wealth - Harriet Martineau
 description: A graphic-novel story of how a nearly deaf woman from a failing family defied Victorian expectations and wrote stories that taught economics to millions — outselling Dickens and challenging slavery.
-image: /stories/harriet-martineau/cover.png
-og:image: /stories/harriet-martineau/cover.png
-twitter:image: /stories/harriet-martineau/cover.png
+image: stories/harriet-martineau/cover.png
+og:image: stories/harriet-martineau/cover.png
+twitter:image: stories/harriet-martineau/cover.png
 social:
    cards: false
 ---

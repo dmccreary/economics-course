@@ -2,9 +2,9 @@
 title: Supply and Demand
 description: An interactive MicroSim demonstrating supply and demand.
 quality_score: 76
-image: /sims/supply-and-demand/supply-and-demand.png
-og:image: /sims/supply-and-demand/supply-and-demand.png
-twitter:image: /sims/supply-and-demand/supply-and-demand.png
+image: sims/supply-and-demand/supply-and-demand.png
+og:image: sims/supply-and-demand/supply-and-demand.png
+twitter:image: sims/supply-and-demand/supply-and-demand.png
 social:
    cards: false
 ---

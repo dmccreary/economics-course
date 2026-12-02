@@ -1,9 +1,9 @@
 ---
 title: Policy Claim Evaluator
 description: Interactive p5.js MicroSim for policy claim evaluator.
-image: /sims/policy-evaluator/policy-evaluator.png
-og:image: /sims/policy-evaluator/policy-evaluator.png
-twitter:image: /sims/policy-evaluator/policy-evaluator.png
+image: sims/policy-evaluator/policy-evaluator.png
+og:image: sims/policy-evaluator/policy-evaluator.png
+twitter:image: sims/policy-evaluator/policy-evaluator.png
 social:
    cards: false
 quality_score: 76

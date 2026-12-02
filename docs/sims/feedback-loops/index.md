@@ -1,9 +1,9 @@
 ---
 title: Systems Thinking Feedback Loops
 description: Interactive p5.js MicroSim for systems thinking feedback loops.
-image: /sims/feedback-loops/feedback-loops.png
-og:image: /sims/feedback-loops/feedback-loops.png
-twitter:image: /sims/feedback-loops/feedback-loops.png
+image: sims/feedback-loops/feedback-loops.png
+og:image: sims/feedback-loops/feedback-loops.png
+twitter:image: sims/feedback-loops/feedback-loops.png
 social:
    cards: false
 quality_score: 76

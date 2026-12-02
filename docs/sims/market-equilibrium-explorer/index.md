@@ -1,9 +1,9 @@
 ---
 title: Market Equilibrium Explorer
 description: Interactive p5.js MicroSim for market equilibrium explorer.
-image: /sims/market-equilibrium-explorer/market-equilibrium-explorer.png
-og:image: /sims/market-equilibrium-explorer/market-equilibrium-explorer.png
-twitter:image: /sims/market-equilibrium-explorer/market-equilibrium-explorer.png
+image: sims/market-equilibrium-explorer/market-equilibrium-explorer.png
+og:image: sims/market-equilibrium-explorer/market-equilibrium-explorer.png
+twitter:image: sims/market-equilibrium-explorer/market-equilibrium-explorer.png
 social:
    cards: false
 quality_score: 76

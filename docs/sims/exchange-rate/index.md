@@ -1,9 +1,9 @@
 ---
 title: Exchange Rate Explorer
 description: Interactive p5.js MicroSim for exchange rate explorer.
-image: /sims/exchange-rate/exchange-rate.png
-og:image: /sims/exchange-rate/exchange-rate.png
-twitter:image: /sims/exchange-rate/exchange-rate.png
+image: sims/exchange-rate/exchange-rate.png
+og:image: sims/exchange-rate/exchange-rate.png
+twitter:image: sims/exchange-rate/exchange-rate.png
 social:
    cards: false
 quality_score: 76

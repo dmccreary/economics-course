@@ -1,9 +1,9 @@
 ---
 title: National Debt Visualizer
 description: Interactive p5.js MicroSim for national debt visualizer.
-image: /sims/national-debt-visualizer/national-debt-visualizer.png
-og:image: /sims/national-debt-visualizer/national-debt-visualizer.png
-twitter:image: /sims/national-debt-visualizer/national-debt-visualizer.png
+image: sims/national-debt-visualizer/national-debt-visualizer.png
+og:image: sims/national-debt-visualizer/national-debt-visualizer.png
+twitter:image: sims/national-debt-visualizer/national-debt-visualizer.png
 social:
    cards: false
 quality_score: 76

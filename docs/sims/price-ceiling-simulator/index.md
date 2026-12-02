@@ -1,9 +1,9 @@
 ---
 title: Price Ceiling Simulator
 description: Interactive p5.js MicroSim for price ceiling simulator.
-image: /sims/price-ceiling-simulator/price-ceiling-simulator.png
-og:image: /sims/price-ceiling-simulator/price-ceiling-simulator.png
-twitter:image: /sims/price-ceiling-simulator/price-ceiling-simulator.png
+image: sims/price-ceiling-simulator/price-ceiling-simulator.png
+og:image: sims/price-ceiling-simulator/price-ceiling-simulator.png
+twitter:image: sims/price-ceiling-simulator/price-ceiling-simulator.png
 social:
    cards: false
 quality_score: 76

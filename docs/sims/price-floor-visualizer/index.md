@@ -1,9 +1,9 @@
 ---
 title: Price Floor Visualizer
 description: Interactive p5.js MicroSim for price floor visualizer.
-image: /sims/price-floor-visualizer/price-floor-visualizer.png
-og:image: /sims/price-floor-visualizer/price-floor-visualizer.png
-twitter:image: /sims/price-floor-visualizer/price-floor-visualizer.png
+image: sims/price-floor-visualizer/price-floor-visualizer.png
+og:image: sims/price-floor-visualizer/price-floor-visualizer.png
+twitter:image: sims/price-floor-visualizer/price-floor-visualizer.png
 social:
    cards: false
 quality_score: 76

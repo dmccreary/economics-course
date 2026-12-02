@@ -1,9 +1,9 @@
 ---
 title: Negative Externality Visualizer
 description: Interactive p5.js MicroSim for negative externality visualizer.
-image: /sims/negative-externality/negative-externality.png
-og:image: /sims/negative-externality/negative-externality.png
-twitter:image: /sims/negative-externality/negative-externality.png
+image: sims/negative-externality/negative-externality.png
+og:image: sims/negative-externality/negative-externality.png
+twitter:image: sims/negative-externality/negative-externality.png
 social:
    cards: false
 quality_score: 76

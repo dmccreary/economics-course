@@ -1,9 +1,9 @@
 ---
 title: Aggregate Demand and Supply
 description: Interactive p5.js MicroSim for aggregate demand and supply.
-image: /sims/ad-as-model/ad-as-model.png
-og:image: /sims/ad-as-model/ad-as-model.png
-twitter:image: /sims/ad-as-model/ad-as-model.png
+image: sims/ad-as-model/ad-as-model.png
+og:image: sims/ad-as-model/ad-as-model.png
+twitter:image: sims/ad-as-model/ad-as-model.png
 social:
    cards: false
 quality_score: 76

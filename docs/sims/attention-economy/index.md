@@ -1,9 +1,9 @@
 ---
 title: Attention Economy Calculator
 description: Interactive p5.js MicroSim for attention economy calculator.
-image: /sims/attention-economy/attention-economy.png
-og:image: /sims/attention-economy/attention-economy.png
-twitter:image: /sims/attention-economy/attention-economy.png
+image: sims/attention-economy/attention-economy.png
+og:image: sims/attention-economy/attention-economy.png
+twitter:image: sims/attention-economy/attention-economy.png
 social:
    cards: false
 quality_score: 76
