@@ -288,7 +288,7 @@
 - **UI Elements:** 8
 - **Difficulty:** Medium
 
-### [Who's In the Labor Force?](../chapters/08-employment-unemployment/index.md#diagram-whos-in-the-labor-force?)
+### [Who's In the Labor Force?](../chapters/08-employment-unemployment/index.md#diagram-whos-in-the-labor-force)
 - **Type:** Diagram
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 1

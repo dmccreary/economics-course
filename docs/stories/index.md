@@ -1,3 +1,7 @@
+---
+hide:
+    toc
+---
 # Stories of Economics Pioneers
 
 These graphic novel stories bring to life the people who shaped economics through bold ideas, personal courage, and creative thinking. Each story is designed to inspire you to see economics as a living, evolving field that connects to ecology, human behavior, systems thinking, and everyday life.

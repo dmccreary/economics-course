@@ -62,7 +62,7 @@ hide:
 | 8 | [Human Capital ROI Calculator](../chapters/08-employment-unemployment/index.md#diagram-human-capital-roi-calculator) |  | Microsim | Not specified | 16 | Hard |  |
 | 8 | [Unemployment Rate Calculator](../chapters/08-employment-unemployment/index.md#diagram-unemployment-rate-calculator) |  | Microsim | Not specified | 15 | Hard |  |
 | 8 | [Unemployment Type Classifier](../chapters/08-employment-unemployment/index.md#diagram-unemployment-type-classifier) |  | Microsim | Not specified | 8 | Medium |  |
-| 8 | [Who's In the Labor Force?](../chapters/08-employment-unemployment/index.md#diagram-whos-in-the-labor-force?) |  | Diagram | Not specified | 1 | Easy |  |
+| 8 | [Who's In the Labor Force?](../chapters/08-employment-unemployment/index.md#diagram-whos-in-the-labor-force) |  | Diagram | Not specified | 1 | Easy |  |
 | 9 | [CPI Market Basket](../chapters/09-inflation-business-cycle/index.md#diagram-cpi-market-basket) |  | Microsim | Not specified | 9 | Very Hard |  |
 | 9 | [Inflation Impact Calculator](../chapters/09-inflation-business-cycle/index.md#diagram-inflation-impact-calculator) |  | Microsim | Not specified | 10 | Very Hard |  |
 | 9 | [Recession Indicators Dashboard](../chapters/09-inflation-business-cycle/index.md#diagram-recession-indicators-dashboard) |  | Microsim | Not specified | 7 | Hard |  |
